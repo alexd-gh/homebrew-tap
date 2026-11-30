@@ -170,7 +170,7 @@ Task Manager is meant to stay out of the way of what it measures:
   changes); reverse DNS lookups run at most four at a time and the latest 4,096 hosts are cached.
 - Every helper command (`nettop`, `launchctl`, `pmset`, …) has a time limit, so a hung one can't stall a page.
 - Graph motion in Extended graphs is done by Core Animation between samples, so the app does no work between
-  samples for it.
+  samples for it. Samples are taken on a steady beat (since 1.19), so each slide ends as the next sample arrives.
 - Paused update speed stops the sampling loop.
 
 ## Packaging, signing and versions
@@ -181,7 +181,7 @@ Task Manager is meant to stay out of the way of what it measures:
 | Binary | Universal: Apple silicon (arm64) and Intel (x86_64) |
 | Signing | Ad-hoc signed with the hardened runtime (since 1.6), not notarized, so the first launch needs **Open Anyway**. The only entitlement is Location, for the Wi-Fi name |
 | Bundle identifiers | `local.alexd-gh.wintaskmanager` (app), `local.alexd-gh.wintaskmanager.hotkey` (hotkey helper); before 1.2 they began with `local.alexander`, and 1.2 copies the old settings over on first launch |
-| Version and build | Version is the release (1.18); the build number goes up by one with every change, so a higher build is always newer. About shows both, the build date and the changes since the previous release |
+| Version and build | Version is the release (1.19); the build number goes up by one with every change, so a higher build is always newer. About shows both, the build date and the changes since the previous release |
 | App icon | A light and a dark icon; on macOS 26 and later the Dock and Finder pick the one that matches dark mode |
 | License | Shown in About › License… and accepted on first launch; see [LICENSE](../LICENSE) |
 

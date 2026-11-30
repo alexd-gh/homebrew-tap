@@ -3,6 +3,11 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.19 — 30 November 2026 (build 93)
+
+- **Smoother graphs:** Extended graphs slide evenly instead of pausing every second; updates keep a steady beat and
+  an early one carries on from where the graph is.
+
 ## 1.18 — 30 November 2026 (build 91)
 
 - **Screenshots:** File › Screenshot and the menu bar icon's Screenshot menu save or copy any page, a Performance

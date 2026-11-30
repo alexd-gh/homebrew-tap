@@ -12,7 +12,7 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.18** (build 91), 30 November 2026 ([what's new](#whats-new-in-118)) |
+| Latest version | **1.19** (build 93), 30 November 2026 ([what's new](#whats-new-in-119)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
@@ -61,7 +61,13 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.18
+## What's new in 1.19
+
+- **Smoother graphs.** With Extended graphs and Smooth motion on, the Performance graphs now slide evenly instead of
+  pausing for a moment every second. Updates arrive on a steady beat, and an update that comes early carries on from
+  where the graph is instead of making it jump.
+
+### 1.18
 
 Screenshots from the menus, a new license, and the last round of code-review fixes
 ([screenshots](docs/screenshots.md#screenshots-of-any-page-118)).
