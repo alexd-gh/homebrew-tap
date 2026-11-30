@@ -3,6 +3,10 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.20 — 30 November 2026 (build 95)
+
+- **License prompt:** the license text scrolls with a trackpad again, not only with a mouse wheel.
+
 ## 1.19 — 30 November 2026 (build 93)
 
 - **Smoother graphs:** Extended graphs slide evenly instead of pausing every second; updates keep a steady beat and

@@ -12,7 +12,7 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.19** (build 93), 30 November 2026 ([what's new](#whats-new-in-119)) |
+| Latest version | **1.20** (build 95), 30 November 2026 ([what's new](#whats-new-in-120)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
@@ -61,7 +61,12 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.19
+## What's new in 1.20
+
+- **License prompt scrolls by trackpad.** On first launch, the license text now scrolls with a trackpad or Magic
+  Mouse swipe, not only with a mouse wheel, so you can read it to the end and turn on **Accept**.
+
+### 1.19
 
 - **Smoother graphs.** With Extended graphs and Smooth motion on, the Performance graphs now slide evenly instead of
   pausing for a moment every second. Updates arrive on a steady beat, and an update that comes early carries on from
