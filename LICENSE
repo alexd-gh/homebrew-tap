@@ -1,50 +1,75 @@
-Task Manager for Mac — Freeware License (version 2)
+Task Manager for Mac — Freeware License (version 3)
 
 Copyright (c) 2026 alexd-gh. All rights reserved.
 
-1. GRANT. You may download, install and use this software (the "Software")
-   free of charge, on any number of computers, for any purpose, including
-   commercial purposes. You may redistribute unmodified copies of the
-   Software free of charge, provided this license is included.
+0. ACCEPTANCE. BY INSTALLING, COPYING OR USING THE SOFTWARE YOU AGREE TO
+   THIS LICENSE. IF YOU DO NOT AGREE, YOU MAY NOT INSTALL OR USE THE
+   SOFTWARE, AND YOU MUST STOP USING IT AND DELETE ALL COPIES OF IT IN YOUR
+   POSSESSION IMMEDIATELY.
 
-2. RESTRICTIONS. You may not: (a) sell, rent or sublicense the Software;
-   (b) modify, decompile, disassemble or reverse engineer it, except where
-   applicable law expressly permits this; (c) remove or alter any copyright
-   notice; or (d) present the Software as your own.
+1. GRANT. You may download, install and use this software (the "Software")
+   free of charge, for your own personal, non-commercial use only, on
+   computers located in the United States of America. You may give
+   unmodified copies of the Software free of charge to other individuals in
+   the United States for their personal use, provided this license is
+   included.
+
+2. RESTRICTIONS. You may not: (a) use the Software for any commercial
+   purpose, including in or for a business, government or other
+   organization, or to provide services to others for a fee; (b) install,
+   use or distribute the Software outside the United States of America,
+   including anywhere in the European Union or the European Economic Area;
+   (c) sell, rent or sublicense the Software; (d) modify, decompile,
+   disassemble or reverse engineer it, except where applicable law
+   expressly permits this; (e) remove or alter any copyright notice; or (f)
+   present the Software as your own. No license is granted for any use not
+   expressly allowed in section 1.
 
 3. OWNERSHIP. The Software is licensed, not sold. The author keeps all
    rights not expressly granted here. The source code is not covered by this
    license and is not licensed to you.
 
-4. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
-   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
-   NON-INFRINGEMENT. YOU USE THE SOFTWARE ENTIRELY AT YOUR OWN RISK. THE
-   SOFTWARE CAN END PROCESSES, CHANGE STARTUP ITEMS AND SERVICES, MOVE APPS
-   AND FILES TO THE TRASH, AND RUN COMMANDS WITH ADMINISTRATOR RIGHTS; YOU
-   ARE RESPONSIBLE FOR THE ACTIONS YOU TAKE WITH IT.
+4. "AS IS", NO WARRANTY, NO RESPONSIBILITY. THE SOFTWARE IS PROVIDED "AS IS"
+   AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY AND
+   NON-INFRINGEMENT. THE AUTHOR DOES NOT WARRANT THAT THE SOFTWARE WILL WORK,
+   BE ERROR-FREE OR BE SAFE TO USE, AND TAKES NO RESPONSIBILITY FOR THE
+   SOFTWARE, ITS RESULTS OR ITS EFFECTS ON YOUR COMPUTER OR DATA. YOU USE THE
+   SOFTWARE ENTIRELY AT YOUR OWN RISK. THE SOFTWARE CAN END PROCESSES, CHANGE
+   STARTUP ITEMS AND SERVICES, MOVE APPS AND FILES TO THE TRASH, AND RUN
+   COMMANDS WITH ADMINISTRATOR RIGHTS; YOU ALONE ARE RESPONSIBLE FOR THE
+   ACTIONS YOU TAKE WITH IT.
 
-5. LIMITATION OF LIABILITY. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE
-   LAW: (a) THE AUTHOR'S TOTAL LIABILITY TO YOU FOR ALL CLAIMS RELATED TO
-   THE SOFTWARE IS LIMITED TO DIRECT DAMAGES OF NO MORE THAN U.S. $1.00;
-   AND (b) THE AUTHOR IS NOT LIABLE FOR ANY OTHER DAMAGES, INCLUDING
-   INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES, LOSS OF
-   DATA, PROFITS OR BUSINESS, DAMAGE TO SYSTEMS OR BUSINESS INTERRUPTION.
+5. NO LIABILITY. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO
+   EVENT SHALL THE AUTHOR BE LIABLE TO YOU OR ANYONE ELSE FOR ANY DAMAGES
+   WHATSOEVER, WHETHER DIRECT OR INDIRECT, INCLUDING INCIDENTAL, SPECIAL,
+   EXEMPLARY, PUNITIVE OR CONSEQUENTIAL DAMAGES, LOSS OF DATA, PROFITS OR
+   BUSINESS, DAMAGE TO SYSTEMS OR HARDWARE, OR BUSINESS INTERRUPTION, ARISING
+   OUT OF OR RELATED TO THE SOFTWARE OR ITS USE OR INABILITY TO BE USED.
    THIS APPLIES HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
    CONTRACT, WARRANTY, STRICT LIABILITY OR TORT (INCLUDING NEGLIGENCE), EVEN
    IF THE AUTHOR KNEW OR SHOULD HAVE KNOWN THAT SUCH DAMAGE WAS POSSIBLE.
+   IF YOU ARE DISSATISFIED WITH THE SOFTWARE, YOUR SOLE AND EXCLUSIVE REMEDY
+   IS TO STOP USING IT AND DELETE IT.
 
-6. SENSITIVE INFORMATION. Like other system tools, the Software shows and can
+6. PRIVACY: NO PERSONAL INFORMATION IS COLLECTED OR SHARED. The Software
+   does not collect, store, sell or share any personal information. It has
+   no accounts, analytics, tracking, advertising or crash reporting, and it
+   sends nothing about you or your computer to the author or to anyone else.
+   What it shows is read from your own computer and stays there. It uses the
+   network only for features you use: looking up the names of hosts your
+   computer is already connected to, opening a web page or search in your
+   browser, and, only if you turn it on, checking GitHub once a day for a new
+   version. That check sends no information about you; like any website,
+   GitHub sees your network address.
+
+7. SENSITIVE INFORMATION. Like other system tools, the Software shows and can
    save or copy information about your computer, such as user names, file
    paths, process arguments, network addresses and host names (for example
    in process samples, copied summaries, exported lists and system reports).
    You are solely responsible for any personal or sensitive information you
    save, copy or share with others through your use of the Software.
-
-7. NO DATA COLLECTION. The Software does not collect personal data and does
-   not send any information to the author. It uses the network only for
-   features you use, such as looking up the names of hosts your computer is
-   already connected to, or opening a web page or search in your browser.
 
 8. NO SUPPORT. The author has no obligation to provide support, updates or
    fixes for the Software.
@@ -53,18 +78,18 @@ Copyright (c) 2026 alexd-gh. All rights reserved.
    are trademarks of Apple Inc. This Software is not affiliated with,
    endorsed or sponsored by Microsoft or Apple.
 
-10. TERMINATION. This license ends automatically if you break its terms. You
-    must then delete all copies of the Software.
+10. TERMINATION. This license ends automatically if you break its terms or
+    no longer agree to them. You must then stop using the Software and
+    delete all copies of it immediately.
 
 11. GOVERNING LAW. This license is governed by the laws of the State of
-    California, United States, without regard to its conflict-of-laws rules.
-    If you use the Software as a consumer, you also keep the protection of
-    any mandatory consumer laws of the country where you live.
+    California and the federal laws of the United States of America,
+    without regard to conflict-of-laws rules.
 
 12. YOUR LEGAL RIGHTS. This license describes certain legal rights. You may
-    have other rights under the laws of your state or country, including
-    consumer rights that cannot be waived. This license does not change those
-    rights where the law does not allow it to.
+    have other rights under the laws of your state that cannot be waived.
+    This license does not change those rights where the law does not allow
+    it to.
 
 13. SEVERABILITY. If any part of this license is held unenforceable, that
     part is limited to the minimum extent necessary and the rest stays in

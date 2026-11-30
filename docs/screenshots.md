@@ -6,7 +6,7 @@ are covered with grey bars; everything else is as the app shows it.
 
 [Processes](#processes) · [Performance](#performance) · [App history](#app-history) · [Startup apps](#startup-apps) ·
 [Users](#users) · [Details](#details) · [Services](#services) · [Settings](#settings) · [Extended graphs](#extended-graphs) ·
-[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.17](#new-in-12-to-117)
+[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.18](#new-in-12-to-118)
 
 Back to the [README](../README.md) · [Technical overview](technical-overview.md)
 
@@ -256,8 +256,8 @@ Graphics/Displays, with the chip's GPU and each display:
 
 ## About and license
 
-Task Manager › About Task Manager shows the version, build, when updates were last checked (with a Check for
-updates… link) and the changes in this release.
+Task Manager › About Task Manager shows the version, build, author, a link to this tap, a Check for updates… link
+and the changes in this release.
 
 ![About Task Manager](images/about.jpg)
 
@@ -275,7 +275,21 @@ At the end of the text, the line under it says so and Accept turns on:
 
 ![License prompt at the end, Accept on](images/license-prompt-end.jpg)
 
-## New in 1.2 to 1.17
+## New in 1.2 to 1.18
+
+### Screenshots of any page (1.18)
+
+File › Screenshot (and the menu bar icon's Screenshot menu) lists every page, each Performance graph and All pages;
+⇧⌘S saves the page you're on and ⌃⇧⌘S copies it. Task Manager draws its own window into the picture, so macOS
+doesn't ask for Screen Recording permission. Settings › Screenshots chooses the folder, the whole window or only the
+page, and PNG or JPEG; a note at the bottom of the window offers Show in Finder and Copy.
+
+![Settings › Screenshots, with the saved-screenshot note](images/settings-screenshots.jpg)
+
+### License version 3 (1.18)
+
+Everyone is asked once to accept license 3: free for personal, non-commercial use in the United States only, with a
+privacy section. The license prompt and About above show the new text.
 
 ### Administrator copy acts for you (1.17)
 

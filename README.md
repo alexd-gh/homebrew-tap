@@ -12,14 +12,14 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.17** (build 84), 26 November 2026 ([what's new](#whats-new-in-117)) |
+| Latest version | **1.18** (build 91), 30 November 2026 ([what's new](#whats-new-in-118)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
-| Price | Free, also for commercial use ([license](#license)) |
+| Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Ad-hoc signed, not notarized ([first launch](#first-launch)) |
-| Author | [alexd-gh](https://github.com/alexd-gh) |
+| Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-114) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-118) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -61,7 +61,29 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.17
+## What's new in 1.18
+
+Screenshots from the menus, a new license, and the last round of code-review fixes
+([screenshots](docs/screenshots.md#screenshots-of-any-page-118)).
+
+- **Screenshots of any page.** File › Screenshot and the menu bar icon's Screenshot menu save or copy a picture of
+  any page, a chosen Performance graph, or every page at once (⇧⌘S saves the page you're on, ⌃⇧⌘S copies it). No
+  Screen Recording permission is needed. Settings › Screenshots picks the folder, whole window or page only, and PNG
+  or JPEG.
+- **Menus stay open.** Submenus such as View › Update speed no longer close by themselves after a second.
+- **Less background work.** Open handles are counted every second only while Details is open, nettop stops while
+  updates are paused, and app icons are kept. The Processes page uses about a fifth less CPU.
+- **Sturdier.** Commands Task Manager runs can't stall it or fill memory, App history loads in the background, Disk
+  space reads large folders as a stream (Stop works at once), lookups and caches are capped, and readings from
+  undocumented interfaces are range-checked.
+- **Smaller fixes.** A process that starts another program shows the new name within 30 s; Properties no longer
+  shows an environment variable as an argument; a second Move to Trash in one Disk space scan works again; Update in
+  Terminal is offered only for the Homebrew copy and says when brew fails.
+- **License version 3.** Free for personal, non-commercial use in the United States only, as is, with a privacy
+  section: no personal information is collected or shared. You're asked once to accept it.
+- **About** names the author as lxndrdndkv and links this tap for downloads, docs and issues.
+
+### 1.17
 
 More fixes from the code review ([screenshots](docs/screenshots.md#administrator-copy-acts-for-you-117)).
 
@@ -211,6 +233,8 @@ Switched on in Settings, an **Advanced** section adds pages that Windows Task Ma
 - **Restart as administrator** (File menu) to see CPU, memory and disk for other users' and root's processes.
   Ending a critical system process asks first.
 - **Control-Shift-Escape** brings Task Manager forward and, if you switch it on, also opens it when it isn't running.
+- **Screenshots** (File menu and the menu bar icon, ⇧⌘S): a picture of any page, a Performance graph or every page,
+  saved or copied, without Screen Recording permission.
 - **Check for updates** (Task Manager menu): shows what's new and updates a Homebrew install in Terminal; daily
   checks are opt-in.
 - **One copy only**, as on Windows: launching it again brings the running window forward.
@@ -354,23 +378,28 @@ Where each number comes from is in the [technical overview](docs/technical-overv
 
 ## License
 
-Task Manager for Mac is **freeware**. The full text is in [LICENSE](LICENSE).
+Task Manager for Mac is **freeware** (license version 3). The full text is in [LICENSE](LICENSE).
 
-- **You may** use it free of charge on any number of Macs, for any purpose, **including commercial use**, and share
-  unmodified copies free of charge with the license included.
-- **You may not** sell, rent or sublicense it, modify or reverse engineer it (except where the law allows), remove
-  its copyright notice, or present it as your own.
-- **It's provided as is.** There is no warranty of any kind, express or implied. Task Manager can end processes,
-  change startup items and services, move apps and files to the Trash and run commands as administrator: you're
+- **By installing or using it you agree to the license.** If you don't agree, don't use it, and delete every copy
+  immediately.
+- **You may** use it free of charge for your own **personal, non-commercial use, in the United States only**, and
+  give unmodified copies free of charge to other people in the US for their personal use, with the license included.
+- **You may not** use it for any commercial purpose (including in or for a business, government or other
+  organization), install, use or distribute it **outside the United States** (including the EU and EEA), sell, rent
+  or sublicense it, modify or reverse engineer it (except where the law allows), remove its copyright notice, or
+  present it as your own.
+- **It's provided as is,** with all faults and no warranty of any kind, express or implied. The author takes no
+  responsibility for it, its results or its effects on your Mac or data. Task Manager can end processes, change
+  startup items and services, move apps and files to the Trash and run commands as administrator: you alone are
   responsible for what you do with it.
-- **Liability is capped.** To the maximum extent the law allows, the author's total liability is limited to direct
-  damages of US $1, and no other damages (indirect, incidental, special or consequential, including loss of data or
-  business interruption) can be claimed.
-- **Your data.** Task Manager collects no data and sends nothing to the author. What you save or copy from it, such
-  as process samples, summaries and exported lists, can contain user names, paths and network addresses: sharing
-  them is your responsibility.
-- **No support** is promised. The license is governed by **California law**; consumers keep the rights their own
-  country's law gives them.
+- **No liability.** To the maximum extent the law allows, the author isn't liable for any damages, direct or
+  indirect. If you're dissatisfied, your only remedy is to stop using it and delete it.
+- **Your privacy.** Task Manager **doesn't collect, store, sell or share any personal information**. It has no
+  accounts, analytics, tracking, ads or crash reports, and sends nothing about you or your Mac to the author or
+  anyone else. The optional daily update check asks GitHub for the latest version and sends nothing about you.
+- **Your responsibility for what you share.** What you save or copy from it, such as process samples, summaries and
+  exported lists, can contain user names, paths and network addresses: sharing them is up to you.
+- **No support** is promised. The license is governed by **California and US federal law**.
 - **The source code is not licensed** and is not part of this repository.
 
 The app is written in Swift with Apple's frameworks only and contains **no third-party code or libraries**, so no

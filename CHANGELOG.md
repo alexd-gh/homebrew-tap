@@ -3,6 +3,17 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.18 — 30 November 2026 (build 91)
+
+- **Screenshots:** File › Screenshot and the menu bar icon's Screenshot menu save or copy any page, a Performance
+  graph or all pages (⇧⌘S, ⌃⇧⌘S), without Screen Recording permission; Settings › Screenshots.
+- **Menus stay open:** submenus such as View › Update speed no longer close by themselves.
+- **Less background work** and sturdier: handle counts mostly while Details is open, nettop paused with updates,
+  commands time-limited and size-limited, App history loaded in the background, Disk space streams folders, caches
+  and lookups capped, undocumented readings range-checked.
+- **License version 3:** personal, non-commercial use in the United States only; a privacy section.
+- **About** names lxndrdndkv as author and links this tap.
+
 ## 1.17 — 26 November 2026 (build 84)
 
 - **Restart as administrator** acts for your account: Services and Startup apps show your agents, Installed apps'
