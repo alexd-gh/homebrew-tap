@@ -3,6 +3,11 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.21 — 30 November 2026 (build 97)
+
+- **Restart as administrator** works for Homebrew and downloaded installs: macOS no longer blocks the administrator
+  copy as "Not Opened" (it kept the download's quarantine flag).
+
 ## 1.20 — 30 November 2026 (build 95)
 
 - **License prompt:** the license text scrolls with a trackpad again, not only with a mouse wheel.

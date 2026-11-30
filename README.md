@@ -12,7 +12,7 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.20** (build 95), 30 November 2026 ([what's new](#whats-new-in-120)) |
+| Latest version | **1.21** (build 97), 30 November 2026 ([what's new](#whats-new-in-121)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
@@ -61,7 +61,14 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.20
+## What's new in 1.21
+
+- **Restart as administrator works again for Homebrew and downloaded installs.** After you entered your password,
+  macOS showed "Task Manager.app Not Opened" and stopped the administrator copy, because the copy kept the
+  download's quarantine flag. The flag is now removed from the copy, which is still checked to be the exact program
+  you already opened.
+
+### 1.20
 
 - **License prompt scrolls by trackpad.** On first launch, the license text now scrolls with a trackpad or Magic
   Mouse swipe, not only with a mouse wheel, so you can read it to the end and turn on **Accept**.
