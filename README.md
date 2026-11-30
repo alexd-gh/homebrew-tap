@@ -19,7 +19,7 @@ downloads and the documentation; the app's source code is not published.
 | Signing | Ad-hoc signed, not notarized ([first launch](#first-launch)) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-118) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-121) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
