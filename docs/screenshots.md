@@ -6,7 +6,7 @@ are covered with grey bars; everything else is as the app shows it.
 
 [Processes](#processes) · [Performance](#performance) · [App history](#app-history) · [Startup apps](#startup-apps) ·
 [Users](#users) · [Details](#details) · [Services](#services) · [Settings](#settings) · [Extended graphs](#extended-graphs) ·
-[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.22](#new-in-12-to-122)
+[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.23](#new-in-12-to-123)
 
 Back to the [README](../README.md) · [Technical overview](technical-overview.md)
 
@@ -275,12 +275,19 @@ At the end of the text, the line under it says so and Accept turns on:
 
 ![License prompt at the end, Accept on](images/license-prompt-end.jpg)
 
-## New in 1.2 to 1.22
+## New in 1.2 to 1.23
+
+### Force quit asks first (1.23)
+
+The button on a Not responding row says **Force quit** and asks before it closes the app, because unsaved work is
+lost. It acts on exactly the app the row showed.
+
+![Force quit TextEdit? confirmation over Processes](images/force-quit-confirm.jpg)
 
 ### Not responding group (1.22)
 
-An app that stops responding moves out of Apps into a red **Not responding** group at the top, with **End task** on
-the row (it force quits the app, as Force Quit does). The Status column's tooltip says how long it has been frozen.
+An app that stops responding moves out of Apps into a red **Not responding** group at the top, with **Force quit**
+on the row (called End task in 1.22). The Status column's tooltip says how long it has been frozen.
 Settings › Move apps that stop responding to the top switches it off.
 
 ![Processes with TextEdit in the Not responding group](images/processes-not-responding.jpg)

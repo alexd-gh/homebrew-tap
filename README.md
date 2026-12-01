@@ -12,14 +12,14 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.22** (build 101), 30 November 2026 ([what's new](#whats-new-in-122)) |
+| Latest version | **1.23** (build 106), 1 December 2026 ([what's new](#whats-new-in-123)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
-| Signing | Ad-hoc signed, not notarized ([first launch](#first-launch)) |
+| Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-122) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-123) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -46,9 +46,9 @@ unzip it and drag **Task Manager** to Applications.
 
 ## First launch
 
-1. **Open Anyway.** The app is ad-hoc signed and not notarized by Apple, so macOS blocks the first launch. Open it
-   once, then go to System Settings › Privacy & Security and click **Open Anyway** next to Task Manager. You do this
-   once per version.
+1. **Opens like any app.** Since 1.23 Task Manager is signed with a Developer ID and notarized by Apple, so macOS
+   opens it without a warning. (Versions up to 1.22 were ad-hoc signed and needed **Open Anyway** in System Settings ›
+   Privacy & Security.)
 2. **License.** Task Manager shows its license and asks you to accept it before any window opens. Scroll to the end
    of the text to turn on **Accept**, which continues and is remembered; **Quit** (or Escape) closes the app. You're
    asked again only if the license terms change. The text is always available under Task Manager › About Task
@@ -61,13 +61,36 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.22
+## What's new in 1.23
+
+Task Manager is now signed and notarized, and the Not responding group asks before it force quits
+([screenshots](docs/screenshots.md#force-quit-asks-first-123)).
+
+- **No more Open Anyway.** The app is signed with a Developer ID and notarized by Apple, so it opens straight away
+  after installing or updating. Because the signature changed, macOS may ask once more for Location access (for the
+  Wi-Fi name) and for the Control-Shift-Escape helper under Login Items.
+- **Force quit asks first.** The button on a frozen app's row now says **Force quit**, which is what it does, and
+  asks before closing the app, since unsaved work is lost. It acts on exactly the app the row showed.
+- **Two copies of one app each get a row.** If you run a second copy of an app and only that copy freezes, it now
+  shows up in the Not responding group instead of hiding under the first copy.
+- **Safer Restart as administrator.** The administrator copy is staged in its own folder and checked against the
+  running app by the kernel's own record of it; only copies Task Manager marked are cleaned up. Find open file,
+  Connections and screenshot Copy act on exactly what they showed.
+
+<table>
+  <tr>
+    <td><img src="docs/images/processes-not-responding.jpg" alt="Processes with a Not responding group and its Force quit button"><br><sub>A frozen app at the top, with Force quit</sub></td>
+    <td><img src="docs/images/force-quit-confirm.jpg" alt="Force quit TextEdit? confirmation"><br><sub>Force quit asks first</sub></td>
+  </tr>
+</table>
+
+### 1.22
 
 A frozen app goes to the top, and the graph summary can be a slim strip
 ([screenshots](docs/screenshots.md#not-responding-group-122)).
 
 - **Apps that stop responding move to the top.** Processes shows a red **Not responding** group above Apps, with
-  how long the app has been frozen and an **End task** button on the row that force quits it. It's on by default
+  how long the app has been frozen and a button on the row that force quits it (labelled **Force quit** since 1.23). It's on by default
   (Settings › Move apps that stop responding to the top), so the Status column now shows Not responding without
   Show advanced readings.
 - **Summary as a horizontal strip.** The graph summary window can be a strip to leave on top of a game or a
@@ -77,7 +100,7 @@ A frozen app goes to the top, and the graph summary can be a slim strip
 
 <table>
   <tr>
-    <td><img src="docs/images/processes-not-responding.jpg" alt="Processes with a Not responding group at the top"><br><sub>A frozen app at the top, with End task</sub></td>
+    <td><img src="docs/images/summary-strip.jpg" alt="Summary as a horizontal strip"><br><sub>The summary strip</sub></td>
     <td><img src="docs/images/summary-strip-menu.jpg" alt="Summary strip and its right-click menu"><br><sub>The summary strip and its menu</sub></td>
   </tr>
 </table>

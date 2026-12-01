@@ -3,6 +3,14 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.23 — 1 December 2026 (build 106)
+
+- **Signed and notarized:** Developer ID signature and Apple notarization, so no Open Anyway step; macOS may ask
+  once more for Location and the hotkey helper.
+- **Force quit asks first:** the Not responding row's button says Force quit and asks before closing the app.
+- **Two copies of one app** each get their own row, so a frozen second copy shows in the Not responding group.
+- **Safer Restart as administrator, Find open file, Connections and screenshot Copy** (code review fixes).
+
 ## 1.22 — 30 November 2026 (build 101)
 
 - **Not responding group:** apps that stop responding move to a red group at the top of Processes, with how long
