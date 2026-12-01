@@ -6,7 +6,7 @@ Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). 
 ## 1.23 — 1 December 2026 (build 106)
 
 - **Signed and notarized:** Developer ID signature and Apple notarization, so no Open Anyway step; macOS may ask
-  once more for Location and the hotkey helper.
+  once more for Location, and Open at login or Control-Shift-Escape may need switching off and on in Settings.
 - **Force quit asks first:** the Not responding row's button says Force quit and asks before closing the app.
 - **Two copies of one app** each get their own row, so a frozen second copy shows in the Not responding group.
 - **Safer Restart as administrator, Find open file, Connections and screenshot Copy** (code review fixes).

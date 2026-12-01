@@ -67,8 +67,9 @@ Task Manager is now signed and notarized, and the Not responding group asks befo
 ([screenshots](docs/screenshots.md#force-quit-asks-first-123)).
 
 - **No more Open Anyway.** The app is signed with a Developer ID and notarized by Apple, so it opens straight away
-  after installing or updating. Because the signature changed, macOS may ask once more for Location access (for the
-  Wi-Fi name) and for the Control-Shift-Escape helper under Login Items.
+  after installing or updating. Because the signature changed, macOS may ask once more for Location access (used
+  only for the Wi-Fi name), and if Open at login or Control-Shift-Escape stops working, switch it off and on in
+  Settings. After that, permissions carry over to later updates.
 - **Force quit asks first.** The button on a frozen app's row now says **Force quit**, which is what it does, and
   asks before closing the app, since unsaved work is lost. It acts on exactly the app the row showed.
 - **Two copies of one app each get a row.** If you run a second copy of an app and only that copy freezes, it now
