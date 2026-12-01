@@ -3,6 +3,13 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.22 — 30 November 2026 (build 101)
+
+- **Not responding group:** apps that stop responding move to a red group at the top of Processes, with how long
+  they've been frozen and End task (force quit) on the row; on by default (Settings).
+- **Summary strip:** the graph summary can be a horizontal strip, with a title bar option, opacity and a choice of
+  graphs (right-click it, or View › Summary layout); ⌥⌘G shows and hides it; steady window sizes.
+
 ## 1.21 — 30 November 2026 (build 97)
 
 - **Restart as administrator** works for Homebrew and downloaded installs: macOS no longer blocks the administrator

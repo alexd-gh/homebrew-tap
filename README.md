@@ -12,14 +12,14 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.21** (build 97), 30 November 2026 ([what's new](#whats-new-in-121)) |
+| Latest version | **1.22** (build 101), 30 November 2026 ([what's new](#whats-new-in-122)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Ad-hoc signed, not notarized ([first launch](#first-launch)) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-121) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-122) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -61,7 +61,28 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.21
+## What's new in 1.22
+
+A frozen app goes to the top, and the graph summary can be a slim strip
+([screenshots](docs/screenshots.md#not-responding-group-122)).
+
+- **Apps that stop responding move to the top.** Processes shows a red **Not responding** group above Apps, with
+  how long the app has been frozen and an **End task** button on the row that force quits it. It's on by default
+  (Settings › Move apps that stop responding to the top), so the Status column now shows Not responding without
+  Show advanced readings.
+- **Summary as a horizontal strip.** The graph summary window can be a strip to leave on top of a game or a
+  terminal. Right-click it (or View › Summary layout) to choose Vertical or Horizontal strip, show the title bar,
+  set the opacity and turn single graphs on and off.
+- **⌥⌘G shows and hides the summary**, and both layouts keep a steady size as the numbers change.
+
+<table>
+  <tr>
+    <td><img src="docs/images/processes-not-responding.jpg" alt="Processes with a Not responding group at the top"><br><sub>A frozen app at the top, with End task</sub></td>
+    <td><img src="docs/images/summary-strip-menu.jpg" alt="Summary strip and its right-click menu"><br><sub>The summary strip and its menu</sub></td>
+  </tr>
+</table>
+
+### 1.21
 
 - **Restart as administrator works again for Homebrew and downloaded installs.** After you entered your password,
   macOS showed "Task Manager.app Not Opened" and stopped the administrator copy, because the copy kept the
@@ -215,7 +236,7 @@ port and background Disk space scans. Every change is in the [release history](C
 
 | Page | What it shows | What you can do |
 |---|---|---|
-| **Processes** | Apps (with their helpers nested), background processes and macOS processes; CPU, memory, disk, network and GPU as a heat map with totals in the header; power usage and its trend (Very low … Very high) | End task, force quit, efficiency mode, switch to, create a process sample, open file location, search online, properties; choose columns by right-clicking the header |
+| **Processes** | Apps (with their helpers nested), background processes and macOS processes, with apps that stopped responding in their own group at the top; CPU, memory, disk, network and GPU as a heat map with totals in the header; power usage and its trend (Very low … Very high) | End task, force quit, efficiency mode, switch to, create a process sample, open file location, search online, properties; choose columns by right-clicking the header |
 | **Performance** | CPU (overall or per core, each core tagged efficiency or performance), memory (in use, or split by type), one tile per disk, each Wi-Fi and Ethernet adapter, GPU (3D and tiler), and battery on Macs that have one; 60 seconds of history each | Copy a summary, graph summary view, network details |
 | **App history** | CPU time, network and energy per app over the last 30 days, recorded while Task Manager runs | Delete usage history |
 | **Startup apps** | Launch agents and daemons with publisher, status, whether running now, when disabled, type and command | Enable or disable, properties, open file location |
@@ -245,7 +266,8 @@ Switched on in Settings, an **Advanced** section adds pages that Windows Task Ma
   every open file, folder, device and pipe.
 - **Double-click the title row** to fill the screen, leaving the menu bar and Dock visible, as maximizing does on
   Windows.
-- **Menu bar icon** with live CPU use, a floating **graph summary** window and a compact **Fewer details** window.
+- **Menu bar icon** with live CPU use, a floating **graph summary** window (a vertical list or a horizontal strip,
+  with opacity and a choice of graphs) and a compact **Fewer details** window.
 - **Extended graphs**: an optional graph style with smooth glowing curves coloured by level and LED meters.
 - **Show advanced readings**: CPU clock speed, Neural Engine (NPU) power, temperatures and "Not responding" status.
 - **Restart as administrator** (File menu) to see CPU, memory and disk for other users' and root's processes.
@@ -267,7 +289,7 @@ Switched on in Settings, an **Advanced** section adds pages that Windows Task Ma
 | ⌘R | Refresh now | ⌘⌫ | End task |
 | ⌘E | Efficiency mode | ⌘I | Properties (Details) |
 | ⇧⌘C | Copy summary | ⌥⌘D | Fewer details |
-| ⌥⌘G | Graph summary view | ⌥⌘T | Always on top |
+| ⌥⌘G | Show or hide graph summary | ⌥⌘T | Always on top |
 | ⇧⌘O | Find open file or port | ⌃⇧⎋ | Show Task Manager |
 
 ## Screenshots

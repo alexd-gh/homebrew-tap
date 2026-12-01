@@ -57,7 +57,7 @@ by default.
 | Properties › Network and Files | The full handle list, refreshed every 2 seconds: sockets with state and endpoints (byte counts from the `nettop` snapshots), files with their path and access mode, and the process at the other end of each pipe |
 | Find open file or port | Walks the handles of every process you can read and matches a path (a file, a folder and what's inside it, or a whole volume) or a port number |
 | Signed-in users and sessions | The login records (`utmpx`), including remote sessions |
-| Not responding | **Undocumented**: the window server's own "app is unresponsive" check, the same one that turns the cursor into a spinner |
+| Not responding | **Undocumented**: the window server's own "app is unresponsive" check, the same one that turns the cursor into a spinner. Since 1.22 it runs by default, and such apps move to their own group at the top of Processes; End task there force quits (as Force Quit does), and the time comes from when Task Manager first saw the app hung |
 
 macOS gives CPU, memory, disk and energy numbers for a process only to its owner or to root. Without administrator
 rights, other users' and system processes show "—" in those columns.
@@ -181,7 +181,7 @@ Task Manager is meant to stay out of the way of what it measures:
 | Binary | Universal: Apple silicon (arm64) and Intel (x86_64) |
 | Signing | Ad-hoc signed with the hardened runtime (since 1.6), not notarized, so the first launch needs **Open Anyway**. The only entitlement is Location, for the Wi-Fi name |
 | Bundle identifiers | `local.alexd-gh.wintaskmanager` (app), `local.alexd-gh.wintaskmanager.hotkey` (hotkey helper); before 1.2 they began with `local.alexander`, and 1.2 copies the old settings over on first launch |
-| Version and build | Version is the release (1.21); the build number goes up by one with every change, so a higher build is always newer. About shows both, the build date and the changes since the previous release |
+| Version and build | Version is the release (1.22); the build number goes up by one with every change, so a higher build is always newer. About shows both, the build date and the changes since the previous release |
 | App icon | A light and a dark icon; on macOS 26 and later the Dock and Finder pick the one that matches dark mode |
 | License | Shown in About › License… and accepted on first launch; see [LICENSE](../LICENSE) |
 

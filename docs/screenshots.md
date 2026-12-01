@@ -6,7 +6,7 @@ are covered with grey bars; everything else is as the app shows it.
 
 [Processes](#processes) · [Performance](#performance) · [App history](#app-history) · [Startup apps](#startup-apps) ·
 [Users](#users) · [Details](#details) · [Services](#services) · [Settings](#settings) · [Extended graphs](#extended-graphs) ·
-[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.18](#new-in-12-to-118)
+[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.22](#new-in-12-to-122)
 
 Back to the [README](../README.md) · [Technical overview](technical-overview.md)
 
@@ -275,7 +275,28 @@ At the end of the text, the line under it says so and Accept turns on:
 
 ![License prompt at the end, Accept on](images/license-prompt-end.jpg)
 
-## New in 1.2 to 1.18
+## New in 1.2 to 1.22
+
+### Not responding group (1.22)
+
+An app that stops responding moves out of Apps into a red **Not responding** group at the top, with **End task** on
+the row (it force quits the app, as Force Quit does). The Status column's tooltip says how long it has been frozen.
+Settings › Move apps that stop responding to the top switches it off.
+
+![Processes with TextEdit in the Not responding group](images/processes-not-responding.jpg)
+
+### Summary strip (1.22)
+
+The graph summary window can be a horizontal strip, to leave over a game or a terminal. Right-click it, or use View ›
+Summary layout, to switch between Vertical and Horizontal strip, show the title bar, set the opacity and turn single
+graphs on and off; ⌥⌘G shows and hides it. Both layouts are as wide as their content and keep that width as the
+numbers change. These were taken with Extended graphs on.
+
+![The summary as a horizontal strip](images/summary-strip.jpg)
+
+![The strip's right-click menu](images/summary-strip-menu.jpg)
+
+![The vertical summary](images/summary-vertical.jpg)
 
 ### Screenshots of any page (1.18)
 
