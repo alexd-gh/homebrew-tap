@@ -3,6 +3,12 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.24 — 1 December 2026 (build 109)
+
+- **Actions reach only the process you saw:** Connections, right-click menus and the Details selection refuse when a
+  process ID now belongs to a newer process.
+- **Restart as administrator** starts the checked copy for the same processor type.
+
 ## 1.23 — 1 December 2026 (build 106)
 
 - **Signed and notarized:** Developer ID signature and Apple notarization, so no Open Anyway step; macOS may ask

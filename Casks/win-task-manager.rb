@@ -1,6 +1,6 @@
 cask "win-task-manager" do
-  version "1.23"
-  sha256 "6987292abdb3b86f9efd67e577a2287993810e4c8be18865b976e87ed9391383"
+  version "1.24"
+  sha256 "1471d5a11ad635fa094c0128cc7a296c995dd90ac6513cb397da3a682bcc506a"
 
   url "https://github.com/alexd-gh/homebrew-tap/releases/download/v#{version}/TaskManager-#{version}.zip"
   name "Task Manager"

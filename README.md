@@ -12,14 +12,14 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.23** (build 106), 1 December 2026 ([what's new](#whats-new-in-123)) |
+| Latest version | **1.24** (build 109), 1 December 2026 ([what's new](#whats-new-in-124)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-123) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-124) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -61,7 +61,16 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.23
+## What's new in 1.24
+
+Safety fixes from a second code review; nothing looks different.
+
+- **Actions reach only the process you saw.** If an app quits and a new process gets its process ID before the list
+  refreshes, End task, Force quit, Efficiency mode, priority and process samples now refuse instead of acting on the
+  new process. This covers Connections, right-click menus and the Details selection.
+- **Restart as administrator** starts the copy for the same processor type (Apple silicon or Intel) that was checked.
+
+### 1.23
 
 Task Manager is now signed and notarized, and the Not responding group asks before it force quits
 ([screenshots](docs/screenshots.md#force-quit-asks-first-123)).
