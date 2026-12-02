@@ -3,6 +3,13 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.26 — 1 December 2026 (build 120)
+
+- **New app identifier** `com.region03.wintaskmanager` (was `local.alexd-gh.wintaskmanager`). Settings are copied
+  over on first launch; approve Task Manager once more in Login Items. The administrator helper is offered again if
+  you had it, and Control-Shift-Escape when closed is switched on again by itself. Open at login needs switching on
+  again; macOS may ask again for Location.
+
 ## 1.25 — 1 December 2026 (build 118)
 
 - **Administrator helper:** approved once in Login Items, it lets every process show CPU, memory, disk, power,

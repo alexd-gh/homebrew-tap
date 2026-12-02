@@ -164,7 +164,7 @@ Both login items appear in System Settings › General › Login Items and switc
 
 | What | Where | Kept for |
 |---|---|---|
-| Settings, license acceptance, startup-item disable dates, disk scan history | `~/Library/Preferences/local.alexd-gh.wintaskmanager.plist` (`local.alexander.wintaskmanager.plist` before 1.2) | Until you change or delete them |
+| Settings, license acceptance, startup-item disable dates, disk scan history | `~/Library/Preferences/com.region03.wintaskmanager.plist` (`local.alexd-gh.wintaskmanager.plist` before 1.26, `local.alexander.wintaskmanager.plist` before 1.2) | Until you change or delete them |
 | App history (daily totals per app, your own processes only) | `~/Library/Application Support/Task Manager/` (private to you since 1.17) | 30 days, saved every minute and on quit |
 | Process samples, output of commands run as administrator | `~/Library/Logs/Task Manager/` | Until you delete them |
 
@@ -194,7 +194,7 @@ Task Manager is meant to stay out of the way of what it measures:
 | Download | A ZIP of `Task Manager.app` on this repository's releases; the cask installs it to `/Applications` |
 | Binary | Universal: Apple silicon (arm64) and Intel (x86_64) |
 | Signing | Developer ID signed and notarized by Apple, ticket stapled (since 1.23; ad-hoc signed up to 1.22), with the hardened runtime (since 1.6). The only entitlement is Location, for the Wi-Fi name |
-| Bundle identifiers | `local.alexd-gh.wintaskmanager` (app), `local.alexd-gh.wintaskmanager.hotkey` (hotkey helper); before 1.2 they began with `local.alexander`, and 1.2 copies the old settings over on first launch |
+| Bundle identifiers | `com.region03.wintaskmanager` (app), `.hotkey` (hotkey helper) and `.helper` (administrator helper) after it; before 1.26 they began with `local.alexd-gh`, before 1.2 with `local.alexander`. The first launch under a new identifier copies the old settings over, registers the hotkey helper again if it was on, and offers the administrator helper again if it was set up |
 | Version and build | Version is the release (1.24); the build number goes up by one with every change, so a higher build is always newer. About shows both, the build date and the changes since the previous release |
 | App icon | A light and a dark icon; on macOS 26 and later the Dock and Finder pick the one that matches dark mode |
 | License | Shown in About › License… and accepted on first launch; see [LICENSE](../LICENSE) |

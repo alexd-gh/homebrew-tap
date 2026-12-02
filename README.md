@@ -12,14 +12,14 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.25** (build 118), 1 December 2026 ([what's new](#whats-new-in-125)) |
+| Latest version | **1.26** (build 120), 1 December 2026 ([what's new](#whats-new-in-126)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-125) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-126) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,20 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.25
+## What's new in 1.26
+
+Task Manager has a new app identifier, `com.region03.wintaskmanager` (it was `local.alexd-gh.wintaskmanager`).
+Nothing looks different, and your settings come with it.
+
+- **Settings carry over** on the first launch: license, theme, columns and the rest.
+- **Approve Task Manager once more** in System Settings › General › Login Items › Allow in the Background. macOS
+  ties background items to the identifier, so it treats this as a new app. If you had the administrator helper, Task
+  Manager offers to set it up again; if you had Control-Shift-Escape when closed, it's switched on again by itself.
+- **Open at login** needs switching on again in Settings, and macOS may ask again for Location (used only for the
+  Wi-Fi name).
+- An old "Task Manager" entry may stay listed in Login Items for a while; it no longer runs anything.
+
+### 1.25
 
 The administrator helper: approve it once, and Task Manager sees and manages every process without asking for your
 password ([screenshots](docs/screenshots.md#administrator-helper-125)).
@@ -478,12 +491,12 @@ it on. It reads the state of your own Mac and keeps what it records on your Mac.
 
 | Location | Contents |
 |---|---|
-| `~/Library/Preferences/local.alexd-gh.wintaskmanager.plist` | Settings, license acceptance, startup-item disable dates, disk scan history |
+| `~/Library/Preferences/com.region03.wintaskmanager.plist` | Settings, license acceptance, startup-item disable dates, disk scan history (`local.alexd-gh.wintaskmanager.plist` before 1.26) |
 | `~/Library/Application Support/Task Manager/` | App history (30 days; older days are deleted) |
 | `~/Library/Logs/Task Manager/` | Process samples you create, and the output of commands run as administrator |
 
-`brew uninstall --zap` deletes all three, and the settings file of versions before 1.2
-(`local.alexander.wintaskmanager.plist`).
+`brew uninstall --zap` deletes all three, and the settings files of earlier versions
+(`local.alexd-gh.wintaskmanager.plist` before 1.26, `local.alexander.wintaskmanager.plist` before 1.2).
 
 ## Known limits
 
