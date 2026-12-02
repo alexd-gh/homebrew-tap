@@ -1,11 +1,11 @@
 cask "win-task-manager" do
-  version "1.26"
-  sha256 "8c74b021153204fa9c3b3dc38a2567f571dcf39e3238e441dd06436c37443c98"
+  version "1.27"
+  sha256 "c5951e257719b1255ba64d788f1f1028cb1bffdb15b5341a1e7e30fbffaa68f5"
 
-  url "https://github.com/alexd-gh/homebrew-tap/releases/download/v#{version}/TaskManager-#{version}.zip"
+  url "https://github.com/alexd-gh/task-manager-mac/releases/download/v#{version}/TaskManager-#{version}.zip"
   name "Task Manager"
   desc "Windows 11-style task manager"
-  homepage "https://github.com/alexd-gh/homebrew-tap"
+  homepage "https://github.com/alexd-gh/task-manager-mac"
 
   depends_on macos: :sonoma
 
