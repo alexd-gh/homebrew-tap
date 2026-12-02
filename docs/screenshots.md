@@ -85,14 +85,14 @@ processes.
 ## Details
 
 Every process, Windows-style: PID, status, user name, CPU, memory, architecture and more columns from the header's
-right-click menu. "—" means macOS only shares that number with administrators.
+right-click menu. With the administrator helper on, system processes show their numbers too; without it, "—" means macOS only shares that number with administrators.
 
 ![Details page](images/details.jpg)
 
 ## Services
 
 launchd services: your own agents (User) and system daemons (System), with PID, description and state. Start, Stop
-and Restart; system services ask for your password or Touch ID.
+and Restart; with the administrator helper on, system services change without a password (otherwise they ask for your password or Touch ID).
 
 ![Services page](images/services.jpg)
 
@@ -103,7 +103,7 @@ Theme, start page, update speed, open at login, administrator mode and window be
 ![Settings: general and window management](images/settings.jpg)
 
 …and the other options: account names, history for all processes, advanced readings, Extended graphs and the
-Advanced pages, with the version line at the bottom.
+Advanced pages.
 
 ![Settings: other options and About](images/settings-other.jpg)
 
