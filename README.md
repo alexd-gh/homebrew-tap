@@ -12,14 +12,14 @@ downloads and the documentation; the app's source code is not published.
 
 | | |
 |---|---|
-| Latest version | **1.24** (build 109), 1 December 2026 ([what's new](#whats-new-in-124)) |
+| Latest version | **1.25** (build 118), 1 December 2026 ([what's new](#whats-new-in-125)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-124) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-125) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -42,7 +42,7 @@ unzip it and drag **Task Manager** to Applications.
 |---|---|
 | Update | `brew upgrade --cask win-task-manager` |
 | Uninstall | `brew uninstall --cask win-task-manager` |
-| Uninstall and delete settings, app history and process samples | `brew uninstall --zap --cask win-task-manager` |
+| Uninstall and delete settings, app history, process samples and the administrator helper | `brew uninstall --zap --cask win-task-manager` |
 
 ## First launch
 
@@ -53,6 +53,10 @@ unzip it and drag **Task Manager** to Applications.
    of the text to turn on **Accept**, which continues and is remembered; **Quit** (or Escape) closes the app. You're
    asked again only if the license terms change. The text is always available under Task Manager › About Task
    Manager › License….
+3. **Administrator helper (since 1.25).** Task Manager then offers to set up its administrator helper, so every
+   process shows its numbers and can be ended without a password each time. **Set Up Helper** opens System Settings ›
+   General › Login Items, where you switch on **Task Manager** under Allow in the Background, once. **Not Now** skips
+   it; you can set it up later in Settings › Administrator helper. See [Administrator helper](#administrator-helper).
 
 <table>
   <tr>
@@ -61,7 +65,29 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.24
+## What's new in 1.25
+
+The administrator helper: approve it once, and Task Manager sees and manages every process without asking for your
+password ([screenshots](docs/screenshots.md#administrator-helper-125)).
+
+- **Every process shows its numbers.** System and other users' processes show CPU, memory, disk, power, threads and
+  handles in Processes, Details and Users, instead of "—".
+- **End task, priority and Efficiency mode work on any process**, and Properties › Network and Files list the open
+  sockets and files of system processes too. Ending a critical system process still asks first.
+- **System services without a password.** Services starts, stops and restarts System services, and Startup apps
+  turns system daemons on and off, with no password prompt.
+- **Offered once, after the license**, and from Settings › Administrator helper later. It updates itself with Task
+  Manager. **Restart as administrator** stays available for anyone who doesn't set it up.
+- **Fixed:** after Restart as administrator, the window comes to the front instead of opening behind other apps.
+
+<table>
+  <tr>
+    <td><img src="docs/images/helper-prompt.jpg" alt="Set up the administrator helper? prompt"><br><sub>Offered once, after the license</sub></td>
+    <td><img src="docs/images/details-system-processes.jpg" alt="Details with system processes showing memory"><br><sub>System processes show their numbers</sub></td>
+  </tr>
+</table>
+
+### 1.24
 
 Safety fixes from a second code review; nothing looks different.
 
@@ -303,7 +329,8 @@ Switched on in Settings, an **Advanced** section adds pages that Windows Task Ma
   with opacity and a choice of graphs) and a compact **Fewer details** window.
 - **Extended graphs**: an optional graph style with smooth glowing curves coloured by level and LED meters.
 - **Show advanced readings**: CPU clock speed, Neural Engine (NPU) power, temperatures and "Not responding" status.
-- **Restart as administrator** (File menu) to see CPU, memory and disk for other users' and root's processes.
+- **Administrator helper** (since 1.25): approve it once and every process shows its numbers and can be ended,
+  without a password each time. Without it, **Restart as administrator** (File menu) does the same for one session.
   Ending a critical system process asks first.
 - **Control-Shift-Escape** brings Task Manager forward and, if you switch it on, also opens it when it isn't running.
 - **Screenshots** (File menu and the menu bar icon, ⇧⌘S): a picture of any page, a Performance graph or every page,
@@ -312,6 +339,31 @@ Switched on in Settings, an **Advanced** section adds pages that Windows Task Ma
   checks are opt-in.
 - **One copy only**, as on Windows: launching it again brings the running window forward.
 - **Light and dark app icon**; on macOS 26 and later the Dock and Finder switch with dark mode.
+
+### Administrator helper
+
+macOS shows a process's CPU, memory and disk use, and lets it be ended, only to its owner or an administrator. The
+administrator helper is a small part of Task Manager that runs as root, started by macOS when Task Manager needs it
+and stopped after a minute without use.
+
+- **Setting it up:** at first launch, or Settings › Administrator helper › **Set up helper…**, then switch on
+  **Task Manager** in System Settings › General › Login Items › Allow in the Background. The card says **On** when
+  it works.
+- **What it does:** readings and open handles for every process; End task, End process tree, Restart, priority
+  and Efficiency mode on any process; starting, stopping and restarting system services and turning system daemons
+  on and off. Task Manager asks it only for what macOS won't let it do itself.
+- **What it won't do:** it answers only Task Manager signed by the same developer, never runs a command you type,
+  never ends launchd or itself, and checks that a process is still the one you chose. Services registered by other
+  apps from their own bundles still ask for your password.
+- **Removing it:** Settings › Administrator helper › **Remove helper**, or switch Task Manager off in Login Items.
+  `brew uninstall --zap` removes it too. Without it, **Restart as administrator** works as before.
+
+<table>
+  <tr>
+    <td><img src="docs/images/settings-helper-on.jpg" alt="Settings: Administrator helper On"><br><sub>Settings › Administrator helper</sub></td>
+    <td><img src="docs/images/properties-root-files.jpg" alt="Properties › Files of a system process"><br><sub>Open files of a system process</sub></td>
+  </tr>
+</table>
 
 ### Keyboard shortcuts
 
@@ -413,7 +465,8 @@ it on. It reads the state of your own Mac and keeps what it records on your Mac.
 
 | Access | When | Why |
 |---|---|---|
-| Administrator password or Touch ID | Only when you disable a system startup item, control a system service or restart as administrator | These change system-wide settings or need root |
+| Administrator helper (Login Items) | Only if you set it up, at first launch or in Settings › Administrator helper | A small part of Task Manager runs as root so it can read and manage every process; approved once in System Settings › General › Login Items, removed with **Remove helper** |
+| Administrator password or Touch ID | Without the helper: when you disable a system startup item, control a system service or restart as administrator | These change system-wide settings or need root |
 | Location | Only if you allow it, for the Performance page's Wi-Fi tile | macOS shows the Wi-Fi network name only to apps with Location access. Your location itself is never read |
 | Login items | Only if you switch on Open at login or Control-Shift-Escape when closed | Registers the app, or its small hotkey helper, as a login item; switch it off in Settings |
 | Other apps' data | Only if macOS asks, when you select a sandboxed app on Advanced › Installed apps | Sizing an app's container in `~/Library/Containers` reads another app's data; if you don't allow it, the size shows "—" |
@@ -436,11 +489,13 @@ it on. It reads the state of your own Mac and keeps what it records on your Mac.
 
 These are macOS rules, not bugs.
 
-- **Other users' and root processes** show "—" for CPU, memory, disk and power until you restart as administrator.
-  Efficiency mode works only on your own processes.
+- **Other users' and root processes** show "—" for CPU, memory, disk and power, and can't be ended, unless the
+  administrator helper is on or you restart as administrator. The helper needs the notarized download or Homebrew
+  install; a copy built yourself without a Developer ID can't use it.
 - **Per-process network** updates about every 5 seconds and can miss processes that live shorter than that.
 - **Open handles** (Handles columns, Network and Files tabs, Find open file or port) are readable only for your own
-  processes until you restart as administrator; Find says how many processes it couldn't search.
+  processes, unless the administrator helper is on (Handles columns and Properties) or you restart as administrator.
+  Find open file or port still searches only your own processes with the helper; it says how many it couldn't search.
 - **CPU speed** on Apple silicon needs Show advanced readings; otherwise "Load average" stands in for "Speed".
 - **GPU** shows overall, 3D and tiler use. macOS has no Copy or Video engine breakdown, GPU temperature or driver version.
 - **Startup changes** take effect at the next sign-in or restart.

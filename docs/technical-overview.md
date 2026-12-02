@@ -118,9 +118,23 @@ depends on it shows "—" or is hidden; the rest of the app keeps working.
 
 ## Administrator rights
 
-Task Manager runs as you. Two things need more:
+Task Manager runs as you. Since 1.25 the **administrator helper** gives it root access for a fixed set of things;
+without it, two older paths remain.
 
-- **Single admin actions** (disabling a system daemon, controlling a system service) run that one command as root.
+- **Administrator helper** (Developer ID builds): `TaskManagerHelper`, a small program inside the app
+  (`Contents/MacOS`, with its launchd plist in `Contents/Library/LaunchDaemons`), registered with macOS's
+  `SMAppService.daemon` after you agree and approved once in Login Items. launchd starts it as root when Task Manager
+  connects over XPC and it quits after 60 seconds idle. Each side checks the other's code signature (same team ID
+  and bundle identifier) on every message, and the helper refuses to run at all without a Developer ID team. Its
+  calls are fixed: readings and open-handle lists for given processes; the terminate or kill signal, a nice value
+  (−20 to 20) or the background policy for one process, each only if the process's start time still matches, never
+  for launchd, the kernel, the helper or Task Manager itself; and start, stop, restart, enable or disable for system
+  daemons whose plist is in `/Library/LaunchDaemons` or `/System/Library/LaunchDaemons`, run as `launchctl` without
+  a shell. There is no "run this command" call. Task Manager asks it only after macOS refuses an action. When Task
+  Manager finds an older or silent helper it registers it again once per launch.
+
+- **Single admin actions** without the helper (disabling a system daemon, controlling a system service) run that
+  one command as root.
   If Touch ID for `sudo` is set up on your Mac, you approve it with Touch ID; otherwise macOS shows its standard
   administrator password dialog. Task Manager never sees or stores your password.
 - **Restart as administrator** (File menu) starts a second copy as root, after you authenticate, and closes the

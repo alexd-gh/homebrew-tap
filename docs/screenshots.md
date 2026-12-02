@@ -6,7 +6,7 @@ are covered with grey bars; everything else is as the app shows it.
 
 [Processes](#processes) · [Performance](#performance) · [App history](#app-history) · [Startup apps](#startup-apps) ·
 [Users](#users) · [Details](#details) · [Services](#services) · [Settings](#settings) · [Extended graphs](#extended-graphs) ·
-[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.23](#new-in-12-to-123)
+[Advanced pages](#advanced-pages) · [About and license](#about-and-license) · [New in 1.2 to 1.25](#new-in-12-to-125)
 
 Back to the [README](../README.md) · [Technical overview](technical-overview.md)
 
@@ -275,7 +275,27 @@ At the end of the text, the line under it says so and Accept turns on:
 
 ![License prompt at the end, Accept on](images/license-prompt-end.jpg)
 
-## New in 1.2 to 1.23
+## New in 1.2 to 1.25
+
+### Administrator helper (1.25)
+
+After the license, Task Manager offers its administrator helper once. **Set Up Helper** opens System Settings ›
+General › Login Items, where Task Manager is switched on under Allow in the Background.
+
+![Set up the administrator helper? prompt](images/helper-prompt.jpg)
+
+Settings › Administrator helper shows whether it's on, with Remove helper; before it's set up, the button is
+**Set up helper…**.
+
+![Settings with the Administrator helper card On](images/settings-helper-on.jpg)
+
+With the helper on, system and other users' processes show their memory and CPU in Details, Processes and Users…
+
+![Details with root and system processes showing numbers](images/details-system-processes.jpg)
+
+…and Properties lists their open files and sockets.
+
+![Properties › Files of mds, a root process](images/properties-root-files.jpg)
 
 ### Force quit asks first (1.23)
 

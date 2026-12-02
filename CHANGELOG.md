@@ -3,6 +3,14 @@
 Downloads are on [Releases](https://github.com/alexd-gh/homebrew-tap/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.25 — 1 December 2026 (build 118)
+
+- **Administrator helper:** approved once in Login Items, it lets every process show CPU, memory, disk, power,
+  threads and handles, and lets End task, priority, Efficiency mode, Properties › Network and Files, system services
+  and system startup items work on any process without a password. Offered after the license and in Settings;
+  updates itself; Restart as administrator stays the fallback. `brew uninstall --zap` removes it.
+- **Fixed:** the window after Restart as administrator comes to the front.
+
 ## 1.24 — 1 December 2026 (build 109)
 
 - **Actions reach only the process you saw:** Connections, right-click menus and the Details selection refuse when a
