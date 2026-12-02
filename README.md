@@ -7,6 +7,7 @@ downloads, documentation and issues live in its own repository.
 
 | App | Install | Home |
 |---|---|---|
+| **Paint.MAC**: a raster image editor with Paint.NET's workflow | `brew install --cask alexd-gh/tap/paintdotmac` | [alexd-gh/paint-dot-mac](https://github.com/alexd-gh/paint-dot-mac) |
 | **Task Manager for Mac**: a Windows 11-style Task Manager for macOS | `brew install --cask alexd-gh/tap/win-task-manager` | [alexd-gh/task-manager-mac](https://github.com/alexd-gh/task-manager-mac) |
 
 ## Using the tap
