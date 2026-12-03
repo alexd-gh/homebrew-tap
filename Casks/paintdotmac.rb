@@ -1,6 +1,6 @@
 cask "paintdotmac" do
-  version "0.5"
-  sha256 "f25ce42f2f5bffd3a903270a7796efcb8a204e3c0bf7be91b50011f416f83fc5"
+  version "0.7"
+  sha256 "7a666e8c37171c083dfcde8d3a5de69383705f44bb50a6176e26d1b1e80105c4"
 
   url "https://github.com/alexd-gh/paint-dot-mac/releases/download/v#{version}/Paint.MAC-#{version}.zip"
   name "Paint.MAC"
