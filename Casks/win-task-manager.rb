@@ -1,6 +1,6 @@
 cask "win-task-manager" do
-  version "1.28"
-  sha256 "d9545e2bb5f08c33d8ed468b24fb1ef33f5100ffd3ef35e19ea1e3d90165f09c"
+  version "1.29"
+  sha256 "fbbdbbed0828700fef63440ddab5e0bf38e9e5359d045ce2aefa479ba9d0fdc0"
 
   url "https://github.com/alexd-gh/task-manager-mac/releases/download/v#{version}/TaskManager-#{version}.zip"
   name "Task Manager"
